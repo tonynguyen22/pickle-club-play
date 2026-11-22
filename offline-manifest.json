@@ -1,7 +1,7 @@
 {
-  "version": "0.56.0-online-response",
-  "digest": "ad42383036ffb802",
-  "bytes": 24522335,
+  "version": "0.58.0-guard-dink",
+  "digest": "b5447a34d2ad4e4b",
+  "bytes": 24522963,
   "files": [
     {
       "url": "app/apple-touch-icon.png",
@@ -19,14 +19,14 @@
       "hash": "cbad7578fa9f5f7df51372a0e860cecdf989ac3c3cab41fa72bf69b45bc1534b"
     },
     {
-      "url": "assets/game-7CKMpHLE.js",
+      "url": "assets/game-CIVr2KW0.js",
       "bytes": 1369,
-      "hash": "eee8bd5b660e0ed0a077e70adfcbd5b6e4235aa8e83fe023c9a885fa667bd176"
+      "hash": "302080ad8a9f38883ba90b0e27af0a468ddc26007d36f2006433638e2de8dbe6"
     },
     {
-      "url": "assets/main-B1A-gfsS.js",
-      "bytes": 2417066,
-      "hash": "bf547e1a68a8cae294744b54396c187584e949d8a4991703a926e875511829a3"
+      "url": "assets/main-C_6c0nnG.js",
+      "bytes": 2417694,
+      "hash": "44ea0bbb3adcad9fa6c86155a524c1d424141f31e9b0305af2931a9d75f1d41e"
     },
     {
       "url": "assets/main-DM-PPmIK.css",
@@ -226,7 +226,7 @@
     {
       "url": "index.html",
       "bytes": 2745,
-      "hash": "0db0a402cc216141f963cb8223191ee6fe5d7442f55cae88579cd1e4cdeea127",
+      "hash": "560ee4f9a64abe03c23219d7d1f697ca3fd2c2c3cf0ed31f2f672ad1b7e76cab",
       "documentSource": "game-shell.bin"
     },
     {
