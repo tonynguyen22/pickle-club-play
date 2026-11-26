@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173e3d"><title>Đánh đôi · Pickleball Club</title>
+  <style>*{box-sizing:border-box}body{color:#fff;background:#193e3c;margin:0;font:600 16px system-ui,sans-serif}canvas{width:100vw;height:100dvh;display:block}aside{background:#153431f2;border-radius:8px;min-width:172px;padding:10px 14px;position:absolute;top:14px;left:14px}small{color:#c1d6ce;font-size:11px}p{align-items:center;gap:8px;margin:4px 0;display:flex}b{margin-left:auto}i{background:#9bb188;width:6px;height:15px}p+p i{background:#cbacdb}footer{white-space:nowrap;background:#153431f2;border-radius:8px;padding:8px 15px;position:absolute;bottom:14px;left:50%;transform:translate(-50%)}</style>
+  <script type="module" crossorigin src="./assets/watch-B_4JNkV_.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/athlete-catalog-CIWH29vn.js">
+  <link rel="modulepreload" crossorigin href="./assets/environment-CZrsl7p_.js">
+  <link rel="modulepreload" crossorigin href="./assets/state-CQn2QhV1.js">
+  <link rel="modulepreload" crossorigin href="./assets/audio-D6gJ5EK8.js">
+</head>
+<body>
+  <canvas aria-label="Trận đánh đôi AI trên sân 3D"></canvas>
+  <aside><small>ĐÔI AI · CHẠM 5 ĐIỂM</small><p><i></i>Fern Court <b>0</b></p><p><i></i>Lilac Rally <b>0</b></p></aside>
+  <footer role="status">Đang mở sân…</footer>
+</body></html>

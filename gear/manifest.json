@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "project": "Pickle! Club mobile",
+  "source": "club-collection.js + club-gear-art.js + club-gear-3d.js",
+  "authorship": "Original project-specific vector masters, shader patterns and 3D geometry. No third-party artwork.",
+  "items": [
+    {
+      "id": "club-rally",
+      "type": "kits",
+      "file": "club-rally.svg"
+    },
+    {
+      "id": "club-tideline",
+      "type": "kits",
+      "file": "club-tideline.svg"
+    },
+    {
+      "id": "club-terracotta",
+      "type": "kits",
+      "file": "club-terracotta.svg"
+    },
+    {
+      "id": "club-courtside",
+      "type": "kits",
+      "file": "club-courtside.svg"
+    },
+    {
+      "id": "club-afterhours",
+      "type": "kits",
+      "file": "club-afterhours.svg"
+    },
+    {
+      "id": "club-papaya",
+      "type": "kits",
+      "file": "club-papaya.svg"
+    },
+    {
+      "id": "club-riverside",
+      "type": "kits",
+      "file": "club-riverside.svg"
+    },
+    {
+      "id": "club-matchpoint",
+      "type": "kits",
+      "file": "club-matchpoint.svg"
+    },
+    {
+      "id": "club-rosewood",
+      "type": "kits",
+      "file": "club-rosewood.svg"
+    },
+    {
+      "id": "club-rally-paddle",
+      "type": "paddles",
+      "file": "club-rally-paddle.svg"
+    },
+    {
+      "id": "club-tideline-paddle",
+      "type": "paddles",
+      "file": "club-tideline-paddle.svg"
+    },
+    {
+      "id": "club-terracotta-paddle",
+      "type": "paddles",
+      "file": "club-terracotta-paddle.svg"
+    },
+    {
+      "id": "club-courtside-paddle",
+      "type": "paddles",
+      "file": "club-courtside-paddle.svg"
+    },
+    {
+      "id": "club-afterhours-paddle",
+      "type": "paddles",
+      "file": "club-afterhours-paddle.svg"
+    },
+    {
+      "id": "club-papaya-paddle",
+      "type": "paddles",
+      "file": "club-papaya-paddle.svg"
+    },
+    {
+      "id": "club-riverside-paddle",
+      "type": "paddles",
+      "file": "club-riverside-paddle.svg"
+    },
+    {
+      "id": "club-matchpoint-paddle",
+      "type": "paddles",
+      "file": "club-matchpoint-paddle.svg"
+    },
+    {
+      "id": "club-rosewood-paddle",
+      "type": "paddles",
+      "file": "club-rosewood-paddle.svg"
+    },
+    {
+      "id": "club-rally-shoe",
+      "type": "shoes",
+      "file": "club-rally-shoe.svg"
+    },
+    {
+      "id": "club-tideline-shoe",
+      "type": "shoes",
+      "file": "club-tideline-shoe.svg"
+    },
+    {
+      "id": "club-terracotta-shoe",
+      "type": "shoes",
+      "file": "club-terracotta-shoe.svg"
+    },
+    {
+      "id": "club-courtside-shoe",
+      "type": "shoes",
+      "file": "club-courtside-shoe.svg"
+    },
+    {
+      "id": "club-afterhours-shoe",
+      "type": "shoes",
+      "file": "club-afterhours-shoe.svg"
+    },
+    {
+      "id": "club-papaya-shoe",
+      "type": "shoes",
+      "file": "club-papaya-shoe.svg"
+    },
+    {
+      "id": "club-riverside-shoe",
+      "type": "shoes",
+      "file": "club-riverside-shoe.svg"
+    },
+    {
+      "id": "club-rally-cap",
+      "type": "accessories",
+      "file": "club-rally-cap.svg"
+    },
+    {
+      "id": "club-tideline-visor",
+      "type": "accessories",
+      "file": "club-tideline-visor.svg"
+    },
+    {
+      "id": "club-terracotta-wrist",
+      "type": "accessories",
+      "file": "club-terracotta-wrist.svg"
+    },
+    {
+      "id": "club-courtside-visor",
+      "type": "accessories",
+      "file": "club-courtside-visor.svg"
+    },
+    {
+      "id": "club-papaya-visor",
+      "type": "accessories",
+      "file": "club-papaya-visor.svg"
+    },
+    {
+      "id": "club-afterhours-cap",
+      "type": "accessories",
+      "file": "club-afterhours-cap.svg"
+    },
+    {
+      "id": "club-riverside-cap",
+      "type": "accessories",
+      "file": "club-riverside-cap.svg"
+    },
+    {
+      "id": "club-matchpoint-band",
+      "type": "accessories",
+      "file": "club-matchpoint-band.svg"
+    },
+    {
+      "id": "club-rosewood-band",
+      "type": "accessories",
+      "file": "club-rosewood-band.svg"
+    },
+    {
+      "id": "club-courtside-wrist",
+      "type": "accessories",
+      "file": "club-courtside-wrist.svg"
+    },
+    {
+      "id": "club-papaya-wrist",
+      "type": "accessories",
+      "file": "club-papaya-wrist.svg"
+    },
+    {
+      "id": "club-afterhours-wrist",
+      "type": "accessories",
+      "file": "club-afterhours-wrist.svg"
+    },
+    {
+      "id": "club-riverside-wrist",
+      "type": "accessories",
+      "file": "club-riverside-wrist.svg"
+    }
+  ]
+}

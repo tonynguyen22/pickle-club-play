@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102724"><title>Passive • Pickle! Club</title>
+  <link rel="icon" href="./app/icon-192.png">
+  <script type="module" crossorigin src="./assets/ultimate-QnL8pIAe.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/athlete-catalog-CIWH29vn.js">
+  <link rel="modulepreload" crossorigin href="./assets/environment-CZrsl7p_.js">
+  <link rel="stylesheet" crossorigin href="./assets/ultimate-BqfzBale.css">
+  <link rel="stylesheet" crossorigin href="./assets/fonts-DC9qPv6u.css">
+</head>
+<body>
+<header><div class="brand"><i class="ballmark" aria-hidden="true"></i>Pickle! Club</div><span class="divider"></span><span>Phòng xem động tác</span>
+  <label class="camera">Góc máy <select id="camera"><option value="court">Cuối sân</option><option value="top">Từ trên cao</option><option value="close">Cận điểm chạm</option></select></label></header>
+<main>
+  <section class="player" aria-label="Phát hoạt cảnh">
+    <div class="stage"><canvas id="court" aria-label="Sân pickleball 3D, bạn mặc áo xanh ở sân gần"></canvas>
+      <div class="stage-top"><div class="status"><i></i><span id="phase">Đang mở sân</span></div>
+      <div class="gauges"><div class="meter"><div><span>Thanh ulti</span><strong id="percent">—</strong></div><div class="bar"><i id="fill"></i></div></div>
+      <div class="meter stamina" id="stamina" hidden><div><span>Thể lực đối thủ</span><strong id="energy"></strong></div><div class="bar"><i id="energy-fill"></i></div></div></div></div>
+      <div class="stroke" id="gesture" hidden><div class="swipe-icon"><i id="finger"></i></div><div><small>Cú vuốt mô phỏng</small><b id="command"></b></div></div>
+      <div id="swipe-hint" hidden role="status">Vuốt về phía đối thủ và thả ở vòng đích.</div>
+      <div id="loading" role="status">Đang dựng sân 3D…</div>
+    </div>
+    <div class="transport">
+      <div class="timeline"><input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Tua hoạt cảnh"></div>
+      <button id="play" class="play" aria-label="Tạm dừng">Ⅱ</button><button id="restart" title="Xem lại từ đầu" aria-label="Xem lại từ đầu">↺</button>
+      <span id="clock">0,0 s</span><button id="to-hit">Đến cú vuốt</button><a id="trial-mode" href="?play=1">Tự vuốt thử</a>
+      <label class="speed"><select id="speed" aria-label="Tốc độ phát"><option value=".5">0,5×</option><option selected value="1">1×</option><option value="1.5">1,5×</option></select></label>
+      <label class="continuous"><input type="checkbox" id="auto" checked> Liên phát</label>
+    </div>
+  </section>
+  <aside>
+    <label class="kicker" for="skill">Chiêu trang bị</label>
+    <select id="skill" aria-label="Chiêu trang bị"></select>
+    <div id="case-label" class="subtitle"></div>
+    <fieldset class="corners" id="corner-picker" hidden><legend>Đích smash</legend><button type="button" data-corner="left">Góc bếp trái</button><button type="button" data-corner="right">Góc bếp phải</button></fieldset>
+    <div class="steps"><section><h2>Đường bóng đến</h2><p id="setup"></p></section>
+      <section><h2>Cơ hội kích hoạt</h2><p id="rule"></p></section>
+      <section><h2 id="out-label">Cú trả</h2><p id="out"></p></section></div>
+    <fieldset><legend>So sánh cùng một chiêu</legend><div id="variants"></div></fieldset>
+    <div class="legend"><span><i></i>Bóng đến</span><span><i></i>Cú passive</span></div>
+    <div class="next"><button id="prev" aria-label="Chiêu trước">‹</button><span id="ordinal"></span><button id="next" aria-label="Chiêu tiếp theo">›</button></div>
+  </aside>
+</main>
+</body></html>

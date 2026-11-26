@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#24483e"><link rel="icon" href="./app/icon-192.png"><title>Pickle! Club · Bộ hình</title>  <script type="module" crossorigin src="./assets/art-DC8WnBPR.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/athlete-catalog-CIWH29vn.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-art-DnAJsXtJ.js">
+  <link rel="stylesheet" crossorigin href="./assets/coach-art-CYUB031c.css">
+  <link rel="stylesheet" crossorigin href="./assets/art-C3b3Xt18.css">
+  <link rel="stylesheet" crossorigin href="./assets/fonts-DC9qPv6u.css">
+</head>
+<body><header class="art-header"><a href="./" aria-label="Về game">←</a><h1>Pickle! Club <span>Bộ hình</span></h1><a href="./review.html">Nhân vật 3D ↗</a></header><main class="art-shelf"><nav class="art-filters" aria-label="Nhóm hình"><button data-group="looks" aria-pressed="false">Bộ phối</button><button data-group="controls" aria-pressed="true">Điều khiển</button><button data-group="shots" aria-pressed="false">Cú đánh</button><button data-group="athletes" aria-pressed="false">Nhân vật</button><button data-group="gear" aria-pressed="false">Trang bị</button></nav><div class="art-grid" aria-live="polite"></div></main></body></html>

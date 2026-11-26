@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "project": "Pickle! Club",
+  "authorship": "Original vector artwork and palettes authored for this project. Shared thumbnails and in-game paddle textures.",
+  "source": [
+    "career-collection.js",
+    "club-gear-art.js",
+    "club-gear-3d.js"
+  ],
+  "items": [
+    {
+      "id": "cup-solo-paddle",
+      "cup": "singles",
+      "type": "paddles",
+      "file": "cup-solo-paddle.svg"
+    },
+    {
+      "id": "cup-duo-kit",
+      "cup": "doubles",
+      "type": "kits",
+      "file": "cup-duo-kit.svg"
+    },
+    {
+      "id": "journey-first-wrap",
+      "stageId": "first-rally",
+      "type": "accessories",
+      "file": "journey-first-wrap.svg"
+    },
+    {
+      "id": "journey-baseline-shoe",
+      "stageId": "baseline",
+      "type": "shoes",
+      "file": "journey-baseline-shoe.svg"
+    },
+    {
+      "id": "journey-angle-paddle",
+      "stageId": "open-court",
+      "type": "paddles",
+      "file": "journey-angle-paddle.svg"
+    },
+    {
+      "id": "journey-net-visor",
+      "stageId": "net-rush",
+      "type": "accessories",
+      "file": "journey-net-visor.svg"
+    },
+    {
+      "id": "journey-pressure-paddle",
+      "stageId": "pressure",
+      "type": "paddles",
+      "file": "journey-pressure-paddle.svg"
+    },
+    {
+      "id": "journey-champion",
+      "stageId": "club-final",
+      "type": "kits",
+      "file": "journey-champion.svg"
+    }
+  ]
+}
